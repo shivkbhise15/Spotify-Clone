@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spotify - Web Player: Music for everyone</title>
+    <link rel="stylesheet" href="./style/utility.css" />
+    <link rel="stylesheet" href="./style/style.css" />
+    <!-- <link rel="stylesheet" href="https://sets.hugeicons.com/YOUR-SET-ID.css" crossorigin="anonymous"> -->
+</head>
+
+<body>
+    <!-- <img src="./logo.svg"> -->
+    <div class="container flex bg-black">
+        <div class="left">
+            <div class="home bg-grey rounded m-2 p-1">
+                <div class="logo">
+                    <img class="invert" src="./pictures/logo.svg" alt="Logo" />
+                    <img class="close hidden" src="./pictures/cross.svg" alt="">
+                </div>
+                <ul>
+                    <li><img class="invert" src="./pictures/home.svg" alt="Home" />Home</li>
+                    <li><img class="invert" src="./pictures/search.svg" alt="Search" />Search</li>
+                </ul>
+            </div>
+            <div class="library bg-grey rounded m-2 p-1">
+                <div class="heading">
+                    <img class="invert" src="./pictures/icons8-music-library-48.png" alt="img" />
+                    <h2>Your library</h2>
+                </div>
+                <div class="libC">
+                    <ul>
+
+                    </ul>
+                </div>
+                 <div class="footer">
+                    <div><a href="https://www.spotify.com/in-en/legal/"><span>Legal</span></a></div>
+                    <div><a href="https://www.spotify.com/in-en/safetyandprivacy/"><span>Safety & Privacy
+                                Center</span></a></div>
+                    <div><a href="https://www.spotify.com/in-en/legal/privacy-policy/"><span>Privacy Policy</span></a>
+                    </div>
+                    <div><a href="https://www.spotify.com/in-en/legal/cookies-policy/"><span>Cookies</span></a></div>
+                    <div><a href="https://www.spotify.com/in-en/legal/privacy-policy/#s3"><span>About Ads</span></a>
+                    </div>
+                    <div><a href="https://www.spotify.com/in-en/accessibility/"><span>Accessibility</span></a></div>
+                </div>
+            </div>
+           
+        </div>
+        <div class="right ">
+            <div class="header rounded ">
+                <div class="nav">
+                    <img class="hamburger hidden" src="./pictures//hamburger.svg" alt="">
+                    <img class="invert" src="./pictures/icons8-back-to-64.png" alt="">
+                    <img class="invert" src="./pictures/icons8-next-page-64.png" alt="">
+                </div>
+                <div class="buttons">
+                    <button class="signUpBtn">Sign up</button>
+                    <button class="logInBtn">Log in</button>
+                </div>
+            </div>
+            <div class="spotifyPlaylist rounded ">
+                <h1>Spotify Playlist</h1>
+                <div class="card-container">
+                    <div class="card " data-folder="beeps">
+                        <div class="play">
+                            <svg width="45" height="45" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+                                <!-- Green circle background -->
+                                <circle cx="30" cy="30" r="30" fill="green" />
+                                <!-- Black play icon (triangle) -->
+                                <polygon points="25,20 25,40 40,30" fill="black" />
+                            </svg>
+                        </div>
+                        <img src="./pictures/ramsay2.jpg" alt="">
+                        <h2>Beeps ##$$#$</h2>
+                        <p>beeps that even gordon couldnt bear....</p>
+                    </div>
+                    <div class="card" data-folder="birdies">
+                        <div class="play">
+                            <svg width="45" height="45" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+                                <!-- Green circle background -->
+                                <circle cx="30" cy="30" r="30" fill="green" />
+                                <!-- Black play icon (triangle) -->
+                                <polygon points="25,20 25,40 40,30" fill="black" />
+                            </svg>
+                        </div>
+                        <img src="./pictures/birdie.jpg" alt="">
+                        <h2>Birdiesss!!!!</h2>                   
+                        <p>Bird chirps those will get on ur nerves!!!..</p>
+                    </div>                
+                </div>
+                <div class="playbar">
+                    <div class="seekBar">
+                        <div class="circle">
+
+                        </div>
+                    </div>
+                    <div class="songInfo">
+                        track
+                    </div>
+                    <div class="songButtons">
+                        <button class="btn" id="prev"> <img class="invert" src="./pictures/prev.svg" alt=""></button>
+                        <button class="btn"> <img id="play"  src="./pictures/play.svg" alt=""></button>
+                        <button class="btn" id="next"><img class="invert" src="./pictures/next.svg" alt=""></button>
+                    </div>
+                    <div class="songTime">
+                        <span class="timeDisplay"></span>
+                        <div class="volume">
+                            <img src="./pictures/volume.svg" alt="">
+                            <div class="range"><input type="range" name="volume" id=""></div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
